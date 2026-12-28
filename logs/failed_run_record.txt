@@ -1,0 +1,24 @@
+[DATALAD RUNCMD] pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4: dandi validate (streaming) of Dandiset 002044 (draft)
+
+=== Do not change lines below ===
+{
+ "chain": [],
+ "cmd": "apptainer exec --cleanenv code/envs/dandi-validation/image bash './code/run.sh' '.' '002044' './code/pipeline-dandi+validate_desc-default_parameters.json' 'https://dandiarchive.s3.amazonaws.com/dandisets/002044/draft/dandiset.yaml?versionId=yQbU0fJKO6T2byLpArZNI1fNxs9KYC2Q'",
+ "dsid": "91257abd-889d-4df9-acf0-8f12d2248aaa",
+ "exit": 1,
+ "extra_inputs": [
+  "code/envs/dandi-validation/image"
+ ],
+ "inputs": [
+  "./code/run.sh",
+  "./code/run_steps.py",
+  "./code/pipeline-dandi+validate_desc-default_parameters.json",
+  "./sourcedata/assets.jsonld"
+ ],
+ "outputs": [
+  "./sourcedata/002044",
+  "./derivatives"
+ ],
+ "pwd": "."
+}
+^^^ Do not change lines above ^^^
